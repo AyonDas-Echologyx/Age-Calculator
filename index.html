@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Age Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <div class="card">
+
+            <div class="header">
+                AGE CALCULATOR
+            </div>
+
+            <div class="content">
+
+                <div class="form">
+
+                    <!-- DOB -->
+                    <div class="row">
+
+                        <label>Date of Birth</label>
+
+                        <div class="date-group">
+
+                            <select id="dobMonth" class="month"></select>
+
+                            <select id="dobDay" class="day"></select>
+
+                            <input type="text" id="dobYear" class="year" placeholder="YYYY">
+
+                            <button id="dobCalendar" class="calendar-btn"></button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Target Date -->
+
+                    <div class="row">
+
+                        <label>Age at the date of</label>
+
+                        <div class="date-group">
+
+                            <select id="targetMonth" class="month"></select>
+
+                            <select id="targetDay" class="day"></select>
+
+                            <input type="text" id="targetYear" class="year" placeholder="YYYY">
+
+                            <button id="targetCalendar" class="calendar-btn"></button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="row checkbox-row">
+
+                        <input type="checkbox" id="recent">
+                        <label for="recent">Recent date</label>
+
+                    </div>
+
+                    <button id="calculateBtn">
+                        CALCULATE
+                    </button>
+
+                </div>
+
+
+                <div class="result" id="result">
+
+                    <h3>Age:</h3>
+
+                    <p id="r1"></p>
+                    <p id="r2"></p>
+                    <p id="r3"></p>
+                    <p id="r4"></p>
+                    <p id="r5"></p>
+                    <p id="r6"></p>
+                    <p id="r7"></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- hidden calendars -->
+
+    <input type="date" id="hiddenDOB" style="display:none">
+    <input type="date" id="hiddenTarget" style="display:none">
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
